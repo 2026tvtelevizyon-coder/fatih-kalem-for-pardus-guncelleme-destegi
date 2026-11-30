@@ -1,0 +1,14 @@
+Origin: FatihKalemPardus
+Label: Fatih Kalem for Pardus
+Suite: stable
+Codename: pardus
+Date: Mon, 30 Nov 2026 13:07:44 GMT
+Architectures: amd64
+Components: main
+Description: Fatih Kalem for Pardus - guncelleme deposu (fatih-kalem-pardus_0.7.17_amd64.deb)
+MD5Sum:
+ baa1a8b46bdd5732e1c1473e5ebf1628 857 main/binary-amd64/Packages
+ 7306bdf16fe13433b4e99c20a67a558b 516 main/binary-amd64/Packages.gz
+SHA256:
+ 7ed8c9f0153cf5748005711c96e82a4ef1444bc9175f8b8ff5b8f186e8edcdf0 857 main/binary-amd64/Packages
+ 80da1f64dd7e48e4c9f7e5aae87114e5960f19ec2bef670d153cf6d947585c76 516 main/binary-amd64/Packages.gz
